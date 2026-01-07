@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Practice</title>
+</head>
+
+
+<body>
+
+    <div class="login-box">
+        <h2>Login</h2>
+
+        <form>
+            <!-- Username -->
+            <div class="input-box">
+                <input type="text" placeholder="Username" required>
+            </div>
+
+            <!-- Password -->
+            <div class="input-box password-box">
+                <input type="password" placeholder="Password" id="password">
+                <i class="fa-solid fa-eye" id="togglePassword" onclick="showpass()"></i>
+            </div>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Number Checker</title>
+    <link rel="stylesheet" href="style.css">
+
+
+    <div class="box">
+        <h2>Number Checker</h2>
+
+        <input type="number" placeholder="Enter a number" id="numberInput">
+
+        <div class="buttons">
+            <button id="evenBtn" onclick="evencheck()">Even </button>  
+            <button id="oddBtn" onclick="oddcheck()">Odd</button>
+            <button id="primeBtn" onclick="primecheck()">Prime</button>
+        </div>
+
+        <!-- Result show karne ke liye -->
+        <div class="result" id="result">
+            Result will appear here
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <div class="maindiv">
+        <!-- <div>
+            <h1 class="Text">Counter</h1>
+            <P id="Counter" >0</P>
+            <button id="incr"  onclick="Incrment()">Add</button>
+            <button id="decr" onclick="Decrement()">Subs</button>
+            <button id="reset" onclick="reset()">Reset</button>
+
+        </div>
+    </div> -->
+        <div class="counter-box">
+        <h2>Counter</h2>
+
+        <!-- Counter Value -->
+        <div class="count" id="count">
+            0
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <button id="subBtn" onclick="Incrment()">Add</button>
+            <button id="resetBtn" onclick="Decrement()">Sub</button>
+            <button id="addBtn" onclick="reset()">Reset</button>
+        </div>
+    </div>
+    <script>
+        var count = document.getElementById("count").innerHTML
+        console.log(count)
+
+        function Incrment(){
+            incrr = document.getElementById("count")
+            incrr = incrr.innerHTML++
+        }
+        
+            function Decrement(){
+            incrr = document.getElementById("count")
+            incrr = incrr.innerHTML--
+             
+        }
+
+            function reset(){
+            incrr = document.getElementById("count")
+            incrr = incrr.innerHTML=0
+             
+        }
+
+
+
+
+
+
+    </script>
+    <script src="index.js"></script>
+</body>
+</html>
